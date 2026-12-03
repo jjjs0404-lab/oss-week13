@@ -21,6 +21,7 @@ export async function ask(question) {
       messages: [
         { role: "system", content: SYSTEM },
         { role: "user", content: question }],
+      reasoning_effort: "low",
     }),
     
   });
